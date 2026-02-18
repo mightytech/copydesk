@@ -1,0 +1,48 @@
+# System Status
+
+**Last Updated:** 2026-02-18
+
+---
+
+## Tasks
+
+| Task | Status | Notes |
+|------|--------|-------|
+| Format | Operational | Migrated from amg-ghost-tools; references reconciled |
+| Import | Operational | Migrated from amg-ghost-tools; references reconciled |
+| Learn | Operational | Migrated from amg-ghost-tools; references reconciled |
+
+## Skills
+
+| Skill | Status | Notes |
+|-------|--------|-------|
+| `/format` | Active | Domain skill — format content |
+| `/import` | Active | Domain skill — batch import |
+| `/learn` | Active | Domain skill — learning feedback |
+| `/startup` | Active | Framework wrapper |
+| `/maintain` | Active | Framework wrapper |
+| `/friction-log` | Active | Framework wrapper |
+| `/plan` | Active | Framework wrapper |
+| `/preferences` | Active | Framework wrapper |
+| `/validate` | Active | Framework wrapper |
+| `/install` | Active | Framework wrapper |
+| `/update` | Active | Framework wrapper |
+
+## Recent Changes
+
+### 2026-02-18 — Migration reconciliation complete
+
+- Updated all stale file references in app/format.md, app/import.md, app/learn.md
+- Updated friction log templates to use new task names (format, import, learn)
+- Verified overview.md accurately describes the migrated system
+- Verified config-spec.md covers the right configurable areas
+- Verified skill wrappers (/format, /import, /learn) match their task docs
+- NLA Foundations references updated to note framework provides via /startup
+- Logged two observations: uncertain import script filename, dated learn.md examples
+
+### 2026-02-18 — Project creation (migration from amg-ghost-tools)
+
+- Created Copydesk as framework-based successor to amg-ghost-tools
+- Generated framework skeleton via `/create-app`
+- Domain content migrated from original (step 2)
+- Task names updated: post-formatter → format, post-seeder → import, learning-feedback → learn

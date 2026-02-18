@@ -1,0 +1,8 @@
+config.md
+config/
+
+# Proprietary voice packages (add yours here)
+voices/amg/
+
+# Environment and secrets
+.env
