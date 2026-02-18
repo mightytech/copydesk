@@ -2,20 +2,22 @@
 
 A content formatting system built on the [NLA Framework](https://github.com/mightytech/nla-framework). Takes rough content, applies voice and style conventions, and produces publication-ready output.
 
+Copydesk supports pluggable voice packages (editorial identity) and platform packages (output format). Fork it, add your voice, start formatting.
+
 ---
 
 ## Prerequisites
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) installed
-- NLA Framework at `../nla-framework/` (or configure path in `/preferences`)
+- NLA Framework at `../nla-framework/` (or configure path in `config.md`)
 
 ## Quick Start
 
 1. Start Claude Code in this directory
-2. Run `/startup` to load foundational context
-3. Run `/format` with a piece of rough content
-4. Review the output — adjust, approve, or provide corrections
-5. Use `/friction-log` to capture what you notice
+2. Run `/onboard` to create your voice package (or use an existing one)
+3. Run `/startup` to load foundational context
+4. Run `/format` with a piece of rough content
+5. Review the output — adjust, approve, or provide corrections
 
 ---
 
@@ -28,7 +30,7 @@ copydesk/
 │   ├── config-spec.md            # What's configurable
 │   ├── format.md                 # Format task skeleton
 │   ├── import.md                 # Batch import task skeleton
-│   ├── learn.md                  # Learn from corrections (deferred)
+│   ├── learn.md                  # Learn from human corrections
 │   └── shared/
 │       └── common-patterns.md    # Universal patterns (TK notes, review checklist)
 ├── voices/                       # Voice packages (editorial identity)
@@ -36,8 +38,9 @@ copydesk/
 │   └── starter/                  # Template for creating your own voice
 ├── platforms/                    # Output platform packages
 │   └── ghost/                    # Ghost (Lexical JSON)
-│       ├── output-spec.md        # Ghost technical specification
-│       └── lib/                  # Lexical JSON builder functions
+│       └── output-spec.md        # Ghost technical specification
+├── lib/                          # Traditional code helpers
+│   └── lexical-elements.js       # Lexical JSON builder functions
 ├── reference/                    # Maintenance records (not read during formatting)
 │   ├── design-rationale.md       # Why the system is built this way
 │   ├── friction-log.md           # Observations and learnings
@@ -47,19 +50,38 @@ copydesk/
 └── README.md                     # This file
 ```
 
+## Configuration
+
+Set your active voice and platform in `config.md`:
+
+```markdown
+voice: my-org
+platform: ghost
+```
+
+Run `/preferences` for other options — formatting preferences, TK note verbosity, tracing. Config is gitignored and governed by `app/config-spec.md`.
+
+## Creating a Voice
+
+Run `/onboard` to create a new voice package through guided conversation. The skill reads `voices/CONTRACT.md` to understand what a complete voice package needs, interviews you about your organization, and produces the files.
+
+A voice package includes:
+- **voice-and-values.md** (required) — Mission, audience, tone, editorial standards
+- **patterns.md** (required) — Punctuation, emphasis, section types, link conventions
+- **format-guide.md** (recommended) — How to analyze and format your content
+- **rationale.md**, **friction-log.md**, **import-criteria.md** (optional) — grow over time
+
+See `voices/CONTRACT.md` for the full specification and `voices/starter/` for templates.
+
 ## Customization
 
 | To change... | Edit... |
 |--------------|---------|
-| Voice and tone | Your voice package in `voices/` |
+| Voice and tone | Your voice package in `voices/{name}/` |
 | Universal formatting patterns | `app/shared/common-patterns.md` |
-| Output format | Platform package in `platforms/` |
+| Output format | Platform package in `platforms/{name}/` |
 | Task behavior | `app/format.md`, `app/import.md` |
 | User preferences | Run `/preferences` |
-
-## Configuration
-
-Run `/preferences` to personalize Copydesk — formatting preferences, TK note verbosity, tracing. Config lives in `config.md` (gitignored) and is governed by `app/config-spec.md`.
 
 ## Improvement Loop
 
@@ -83,4 +105,4 @@ Pull the framework repo to get skill improvements:
 cd ../nla-framework && git pull
 ```
 
-Thin wrappers in `.claude/skills/` pick up changes automatically. Run `/update` to check for convention updates.
+Run `/update` to check for convention updates.
