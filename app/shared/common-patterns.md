@@ -38,7 +38,9 @@ Phone numbers should be immediately visible and easily copied.
 
 Keep email addresses as plain text or simple mailto links. Either is acceptable:
 - `contact@example.org`
-- `[contact@example.org](mailto:contact@example.org)`
+- `contact@example.org` as a mailto link
+
+How mailto links are rendered depends on the platform — see the platform output spec.
 
 ---
 

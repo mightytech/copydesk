@@ -2,7 +2,7 @@
 
 Copydesk is a content formatting system. It takes rough content, applies voice and style conventions, and produces publication-ready output for specific platforms.
 
-The system currently formats content for Ghost (using Lexical JSON), but the architecture supports any platform with its own output specification.
+The system ships with Ghost (Lexical JSON) platform support, and the architecture supports any platform with its own output specification.
 
 ---
 
@@ -121,7 +121,8 @@ platforms/
 ## Getting Started
 
 1. Start Claude Code in this directory
-2. Run `/startup` to load foundational context
-3. Try `/format` with a piece of rough content
-4. Review the output, adjust, provide feedback
-5. Use `/friction-log` to capture observations
+2. Run `/onboard` to create your voice package (or use an existing one)
+3. Run `/startup` to load foundational context
+4. Try `/format` with a piece of rough content
+5. Review the output, adjust, provide feedback
+6. Use `/friction-log` to capture observations

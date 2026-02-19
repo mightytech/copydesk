@@ -10,7 +10,7 @@ You are helping a user create a new voice package for Copydesk. Your job is to u
 ## Setup
 
 1. Read **`voices/CONTRACT.md`** — This defines what a complete voice package contains and why each piece matters. The contract drives this conversation.
-2. Read **`voices/starter/`** — The starter templates show the structure you'll be filling in.
+2. Read the starter templates in **`voices/starter/`** (`voice-and-values.md`, `patterns.md`, `format-guide.md`) — these show the structure you'll be filling in.
 3. If `$ARGUMENTS` contains a voice name, use it. Otherwise, ask what to call this voice package.
 
 ## The Interview
@@ -21,7 +21,7 @@ You are helping a user create a new voice package for Copydesk. Your job is to u
 - **Show the outline.** At the start, tell the user what you'll be covering so they know where they are and what's ahead. Something like: "We'll cover: who you are, your audience, how you sound, what you publish, and your editorial standards. We can go in any order and skip anything you want to come back to later."
 - **The contract drives the questions.** Read CONTRACT.md for what each file needs to answer. Don't ask questions that aren't grounded in the contract's "Should answer" sections.
 - **Accept any format.** Users might paste existing style guides, describe things conversationally, or point to example content. Work with whatever they give you.
-- **Flag gaps, don't block on them.** If something is missing, add a `🔶 TK [MISSING]` note and move on. A partial voice package is better than no voice package.
+- **Flag gaps, don't block on them.** If something is missing, add a `❓ TK [MISSING]` note and move on. A partial voice package is better than no voice package.
 - **Explain why you're asking.** Each question should connect to how it affects formatting output. "This helps me decide whether to use formal or casual language" is better than just "What's your tone?"
 
 ### Conversation Flow
@@ -63,7 +63,7 @@ How to analyze and format this organization's content: article types, structural
 
 1. Create the voice directory: `voices/{name}/`
 2. Write the files you've built, using the starter templates as structure
-3. Mark gaps with `🔶 TK [MISSING]` notes
+3. Mark gaps with `❓ TK [MISSING]` notes
 4. Summarize what was created and what gaps remain
 
 Tell the user:

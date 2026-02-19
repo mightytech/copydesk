@@ -39,6 +39,8 @@ The `/onboard` skill uses this contract to drive voice creation. It reads what e
 
 **Example sections:** Punctuation Style, Section Types, Emphasis Conventions, Link Formatting, Source Cleanup.
 
+**Boundary with format-guide.md:** Patterns are *mechanical* — things that should be the same every time (dash style, link text conventions, "never add blockquotes"). The format guide is *editorial* — how to analyze content structure, what to look for, how to make judgment calls. If it's a rule, it goes in patterns. If it requires interpretation, it goes in the format guide.
+
 ---
 
 ## Recommended Files
@@ -98,6 +100,8 @@ A voice package is more than tone. It includes:
 - **History** — Why you made specific choices (rationale, friction log)
 
 The directory is called `voices/` because that's intuitive, but a voice package is really a complete editorial identity.
+
+**What does NOT belong in a voice package:** Output rendering — how content is encoded as HTML, JSON, or any specific format. That's the platform package's job (`platforms/{platform}/output-spec.md`). The voice says *what* to produce (sections, labels, structure). The platform says *how* to render it (HTML cards, JSON nodes, API calls).
 
 ---
 

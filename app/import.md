@@ -34,13 +34,15 @@ For each qualifying piece:
 
 **Before running this task, read these documents:**
 
-1. **NLA Foundations** — What NLAs are, the hybrid model, key principles
-2. **Voice and Values** — The active voice package's editorial standards
-3. **Voice Patterns** — Voice-specific conventions
+1. **NLA Foundations** (`../nla-framework/core/nla-foundations.md`) — What NLAs are, the hybrid model, key principles
+2. **Voice and Values** (`voices/{voice}/voice-and-values.md`) — The active voice package's editorial standards
+3. **Voice Patterns** (`voices/{voice}/patterns.md`) — Voice-specific conventions
 4. **Common Patterns** (`app/shared/common-patterns.md`) — Universal patterns
-5. **Voice Import Criteria** — Content selection and filtering rules (if available)
-6. **Platform Output Spec** — API and format details
+5. **Voice Import Criteria** (`voices/{voice}/import-criteria.md`, if it exists) — Content selection and filtering rules
+6. **Platform Output Spec** (`platforms/{platform}/output-spec.md`) — API and format details
 7. **[Format](./format.md)** — Formatting logic (this task uses it)
+
+If `/startup` has already run, items 1-4 and 6 are in context. Items 5 and 7 are loaded on demand by this task.
 
 ---
 

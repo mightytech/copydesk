@@ -120,7 +120,7 @@ Use TK notes liberally:
 - `❓ TK [MISSING]: ...` — Needs content (context, source material)
 - `🔶 TK [SUGGESTION]: ...` — Alternative to consider
 
-Emojis make TK notes visually scannable in CMS editors. TK notes are editorial annotations removed before publishing — the "no emojis in content" rule applies to published output, not to these process markers.
+Emojis make TK notes visually scannable in CMS editors. TK notes are editorial annotations removed before publishing — they're process markers, not published content.
 
 ---
 

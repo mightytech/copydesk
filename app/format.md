@@ -30,12 +30,16 @@ The Format task takes raw content and applies editorial standards:
 
 **Before running this task, read these documents in order:**
 
-1. **NLA Foundations** — What NLAs are, the hybrid model, key principles (loaded by `/startup` from the framework)
-2. **Voice and Values** — The active voice package's identity and editorial standards
-3. **Voice Patterns** — Voice-specific conventions (punctuation, emphasis, section types)
+1. **NLA Foundations** (`../nla-framework/core/nla-foundations.md`) — What NLAs are, the hybrid model, key principles
+2. **Voice and Values** (`voices/{voice}/voice-and-values.md`) — The active voice package's identity and editorial standards
+3. **Voice Patterns** (`voices/{voice}/patterns.md`) — Voice-specific conventions (punctuation, emphasis, section types)
 4. **Common Patterns** (`app/shared/common-patterns.md`) — Universal patterns (TK notes, link principles)
-5. **Voice Format Guide** — Voice-specific formatting guidance (if available)
-6. **Platform Output Spec** — How to produce valid output for the target platform
+5. **Voice Format Guide** (`voices/{voice}/format-guide.md`, if it exists) — Voice-specific formatting guidance
+6. **Platform Output Spec** (`platforms/{platform}/output-spec.md`) — How to produce valid output for the target platform
+
+If `/startup` has already run, items 1-4 and 6 are in context. Item 5 is loaded on demand by this task.
+
+If no voice format guide exists, use voice-and-values.md for tone and patterns.md for conventions — the format task still works, you just have less voice-specific guidance for editorial judgment calls.
 
 This document assumes you've read those. It won't repeat their content.
 
@@ -54,7 +58,7 @@ Read the entire piece. Identify:
 - Where section boundaries fall
 - What the content's overall shape is
 
-Use the voice format guide for voice-specific analysis (article types, structural conventions, etc.).
+If a voice format guide exists, use it for voice-specific analysis (article types, structural conventions, etc.).
 
 ### Step 3: Convert Links
 
