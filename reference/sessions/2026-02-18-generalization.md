@@ -75,6 +75,23 @@ Used throwaway git during restructuring (9 phase commits for safety), then `rm -
 | `rationale.md` | Blockquote evolution, headers, end-matter HTML card, lists, emojis, en-dash, Resources vs Learn More |
 | `friction-log.md` | Editorial Patterns to Watch (link text, section boundaries, list vs paragraph) |
 
+## Post-Implementation Review
+
+After completing the six phases, walked the full document chain (startup → config → voice → patterns → task → platform) and checked every file for coherence. Found 12 issues across six categories:
+
+| Category | What it checks | Issues found |
+|----------|---------------|--------------|
+| Path resolution | Can the LLM find the files it's told to read? | format.md, import.md prerequisites had names without paths |
+| Cross-reference integrity | Do references between docs point to the right places? | AMG patterns named Ghost directly in a voice file |
+| Layer boundaries | Is each concern in the right file? | End-matter HTML in voice patterns (noted for later) |
+| Consistency | Is the same concept described the same way everywhere? | TK note emoji mismatch in onboard skill |
+| Conditional completeness | When something is optional, do all references handle the missing case? | format.md Step 2 referenced format guide without "if available" |
+| Generic/specific alignment | Do generic docs avoid hardcoding specific instances? | CLAUDE.md assumed all voices prohibit emojis |
+
+All 12 issues fixed in one pass. None would have produced errors — all would have silently degraded output quality.
+
+This process felt valuable enough to propose as a framework skill. See `reference/framework-proposal-code-review.md` for the full proposal: a `/code-review` skill that walks the document chain and checks for these six categories of architectural coherence issues. Complements `/validate` (which checks runtime behavior) the way code review complements testing.
+
 ## State at Close
 
 Copydesk is now a generalized, forkable content formatting system. The core app layer (`app/`, `CLAUDE.md`, skills) contains no voice-specific or platform-specific content. Voice packages are pluggable editorial identities. Platform packages are pluggable output formats. The `/onboard` skill creates new voices through contract-driven conversation.
@@ -85,3 +102,4 @@ Remaining work for the future:
 - Multi-target support (same content, different platforms)
 - Text transformation spectrum (format → adapt → transform)
 - Update learn.md examples to reflect current formatting defaults
+- AMG voice package still contains Ghost-specific HTML in end-matter examples (fix when/if AMG targets multiple platforms)
