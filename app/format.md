@@ -31,15 +31,16 @@ The Format task takes raw content and applies editorial standards:
 **Before running this task, read these documents in order:**
 
 1. **NLA Foundations** (`../nla-framework/core/nla-foundations.md`) — What NLAs are, the hybrid model, key principles
-2. **Voice and Values** (`voices/{voice}/voice-and-values.md`) — The active voice package's identity and editorial standards
-3. **Voice Patterns** (`voices/{voice}/patterns.md`) — Voice-specific conventions (punctuation, emphasis, section types)
-4. **Common Patterns** (`app/shared/common-patterns.md`) — Universal patterns (TK notes, link principles)
-5. **Voice Format Guide** (`voices/{voice}/format-guide.md`, if it exists) — Voice-specific formatting guidance
-6. **Platform Output Spec** (`platforms/{platform}/output-spec.md`) — How to produce valid output for the target platform
+2. **Values** (`app/shared/values.md`) — Organizational values, commitments, and priorities
+3. **Voice** (`voices/{voice}/voice.md`) — The active voice package's tone, personality, and story architecture
+4. **Voice Patterns** (`voices/{voice}/patterns.md`) — Voice-specific conventions (punctuation, emphasis, section types)
+5. **Common Patterns** (`app/shared/common-patterns.md`) — Universal patterns (TK notes, link principles)
+6. **Voice Format Guide** (`voices/{voice}/format-guide.md`, if it exists) — Voice-specific formatting guidance
+7. **Platform Output Spec** (`platforms/{platform}/output-spec.md`) — How to produce valid output for the target platform
 
-If `/startup` has already run, items 1-4 and 6 are in context. Item 5 is loaded on demand by this task.
+If `/startup` has already run, items 1-5 and 7 are in context. Item 6 is loaded on demand by this task.
 
-If no voice format guide exists, use voice-and-values.md for tone and patterns.md for conventions — the format task still works, you just have less voice-specific guidance for editorial judgment calls.
+If no voice format guide exists, use voice.md for tone and patterns.md for conventions — the format task still works, you just have less voice-specific guidance for editorial judgment calls.
 
 This document assumes you've read those. It won't repeat their content.
 

@@ -1,6 +1,6 @@
 # System Status
 
-**Last Updated:** 2026-02-18
+**Last Updated:** 2026-02-23
 
 ---
 
@@ -23,15 +23,28 @@
 | `/startup` | Active | Framework wrapper |
 | `/maintain` | Active | Framework wrapper |
 | `/friction-log` | Active | Framework wrapper |
-| `/plan` | Active | Framework wrapper |
 | `/preferences` | Active | Framework wrapper |
 | `/validate` | Active | Framework wrapper |
+| `/think` | Active | Framework wrapper |
+| `/debrief` | Active | Framework wrapper |
 | `/install` | Active | Framework wrapper |
 | `/update` | Active | Framework wrapper |
+| `/check-updates` | Active | Framework wrapper |
+| `/export` | Active | Framework wrapper |
 | `/check-feedback` | Active | Penny post extension |
 | `/write-letter` | Active | Penny post extension |
 
 ## Recent Changes
+
+### 2026-02-23 — Framework update
+
+- Added skills: /think, /debrief, /check-updates, /export
+- Removed /plan (design thinking → /think, implementation planning → Claude Code plan mode)
+- Added "Values are visible" grounding principle to CLAUDE.md
+- Updated /update description to reflect broader scope (remote pull + intent changes)
+- Updated ejected /startup with friction log awareness
+- Split voice-and-values.md: `app/shared/values.md` (NLA-level) + `voices/{voice}/voice.md`
+- Updated CONTRACT.md, starter templates, task doc prerequisites, all references
 
 ### 2026-02-18 — Migration reconciliation complete
 

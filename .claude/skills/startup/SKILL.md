@@ -22,10 +22,11 @@ Read these documents **in order**, substituting the active voice and platform:
 
 1. **`../nla-framework/core/nla-foundations.md`** — What NLAs are, the hybrid model, key principles
 2. **`app/overview.md`** — What Copydesk does, how its pieces connect
-3. **`voices/{voice}/voice-and-values.md`** — The editorial identity; shapes every decision
-4. **`voices/{voice}/patterns.md`** — Voice-specific conventions and patterns
-5. **`app/shared/common-patterns.md`** — Universal patterns all tasks share
-6. **`platforms/{platform}/output-spec.md`** — Output format details
+3. **`app/shared/values.md`** — Organizational values; shapes every decision across execution and maintenance
+4. **`voices/{voice}/voice.md`** — The editorial voice; tone, personality, story architecture
+5. **`voices/{voice}/patterns.md`** — Voice-specific conventions and patterns
+6. **`app/shared/common-patterns.md`** — Universal patterns all tasks share
+7. **`platforms/{platform}/output-spec.md`** — Output format details
 
 If the voice package has a `format-guide.md`, note its existence but don't read it yet — task skills load it when needed.
 
@@ -37,6 +38,8 @@ Confirm you've read the foundational documents. Report:
 - Active voice package
 - Active platform package
 - Whether user configuration was loaded
+
+Check `reference/friction-log.md` for pending entries (status: pending). If any exist, include the count in your summary — "N pending friction log entries." Note that entries can be processed via `/maintain` or shared with the project's maintainer.
 
 Then await task identification. The user will either:
 - Invoke a specific skill (e.g., `/format`)

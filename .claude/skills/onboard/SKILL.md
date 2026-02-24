@@ -10,7 +10,7 @@ You are helping a user create a new voice package for Copydesk. Your job is to u
 ## Setup
 
 1. Read **`voices/CONTRACT.md`** — This defines what a complete voice package contains and why each piece matters. The contract drives this conversation.
-2. Read the starter templates in **`voices/starter/`** (`voice-and-values.md`, `patterns.md`, `format-guide.md`) — these show the structure you'll be filling in.
+2. Read the starter templates in **`voices/starter/`** (`voice.md`, `patterns.md`, `format-guide.md`) — these show the structure you'll be filling in.
 3. If `$ARGUMENTS` contains a voice name, use it. Otherwise, ask what to call this voice package.
 
 ## The Interview
@@ -47,9 +47,13 @@ If the user isn't sure where to start:
 
 As the conversation progresses, build the voice package files. You're filling in the structure from the starter templates with what you learn.
 
-### Required: `voice-and-values.md`
+### NLA-level: `app/shared/values.md`
 
-The core file. Captures: mission, audience, voice qualities, editorial values, ethical commitments. This is the foundation everything else builds on.
+If this file doesn't exist yet, create it during onboarding. Captures: mission, audience, ethical commitments, what the organization stands for. This is NLA-level — shared across all voices.
+
+### Required: `voice.md`
+
+The core voice file. Captures: tone qualities, what the voice sounds like, tone test, story architecture. This is how the organization *sounds* — separate from what it *stands for*.
 
 ### Required: `patterns.md`
 
@@ -79,5 +83,5 @@ If invoked for an existing voice package (the directory already exists), read th
 ## Key Guardrails
 
 - **Don't invent content.** Everything in the voice package should come from the user or be clearly marked as a suggestion (`🔶 TK [VERIFY]`).
-- **Don't over-engineer.** A simple voice-and-values.md with basic tone guidance is enough to start formatting. The package grows through use.
+- **Don't over-engineer.** A simple voice.md with basic tone guidance is enough to start formatting. The package grows through use.
 - **Don't block on completeness.** The contract defines completeness, not minimum viability. Ship what you have, improve later.

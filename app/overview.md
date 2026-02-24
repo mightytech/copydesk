@@ -47,11 +47,14 @@ Raw content → /format → Publication-ready output → Human review
 | `/friction-log` | Log observations from any context | When noticing something worth recording |
 | `/maintain` | Edit the system itself | When improving docs, skills, or lib code |
 | `/validate` | Check system consistency | When verifying the system works as documented |
-| `/plan` | Planning mode for changes | When planning before building |
+| `/think` | Collaborative design exploration | When work involves design judgment |
+| `/debrief` | Reflect on completed work | At task transitions |
 | `/check-feedback` | Discover and triage feedback from intake channels | Periodically, or when checking what's arrived |
 | `/write-letter` | Draft and submit feedback to another project | At the end of maintenance sessions |
 | `/install` | Install a new NLA package | When adding extensions |
-| `/update` | Update installed packages | When checking for updates |
+| `/update` | Update the NLA — pull remotes, apply updates | When checking for or applying updates |
+| `/check-updates` | Scan for available updates | When checking what's changed upstream |
+| `/export` | Export NLA as a plugin | When ready to distribute |
 
 ---
 
@@ -88,13 +91,14 @@ app/
 ├── import.md                ← Batch import task (generic skeleton)
 ├── learn.md                 ← Learning feedback task
 └── shared/
+    ├── values.md            ← Organizational values and commitments
     └── common-patterns.md   ← Universal formatting patterns
 
 voices/
 ├── CONTRACT.md              ← What a voice package contains
 ├── starter/                 ← Template for new voice packages
 └── {voice}/
-    ├── voice-and-values.md  ← Tone, personality, editorial standards
+    ├── voice.md             ← Tone, personality, story architecture
     ├── patterns.md          ← Voice-specific editorial conventions
     ├── format-guide.md      ← Voice-specific formatting guidance
     └── ...                  ← Optional: rationale.md, friction-log.md, import-criteria.md
@@ -109,7 +113,8 @@ platforms/
 ## Document Index
 
 - **`app/overview.md`** — This file. How the pieces connect.
-- **`voices/{voice}/voice-and-values.md`** — Voice principles, editorial values, standards.
+- **`app/shared/values.md`** — Organizational values, commitments, priorities.
+- **`voices/{voice}/voice.md`** — Voice tone, personality, story architecture.
 - **`voices/{voice}/patterns.md`** — Voice-specific editorial conventions.
 - **`app/shared/common-patterns.md`** — Universal patterns (TK notes, review checklist).
 - **`platforms/{platform}/output-spec.md`** — Output format specification.

@@ -16,6 +16,8 @@ This system is a natural language application. The prose in `app/` is the applic
 
 **Judgment over rules.** Explain *why*, not just *what*. Purpose enables edge-case handling in ways that rules never can.
 
+**Values are visible.** Every NLA makes its priorities explicit — readable, debatable, modifiable. There is no neutral default. An NLA with no explicit values still has values — they're the model's training defaults, unexamined.
+
 **Non-determinism is a feature.** The same input may produce different outputs. The goal is great content, not identical content.
 
 **Failure is information.** Capture what didn't work and why. The friction log is a learning journal, not a bug tracker.
@@ -26,9 +28,9 @@ This system is a natural language application. The prose in `app/` is the applic
 
 ## Voice
 
-Every piece of content must sound like the active voice — the organization's editorial identity. The `/startup` skill loads the voice package, which defines tone, values, and conventions. If you're unsure about voice, re-run `/startup`.
+Every piece of content must sound like the active voice — the organization's editorial identity. The `/startup` skill loads the voice package, which defines tone and conventions. If you're unsure about voice, re-run `/startup`.
 
-Voice packages live in `voices/{name}/`. The active voice is set in `config.md` (default: `amg`). The full voice guide is in `voices/{voice}/voice-and-values.md`.
+Voice packages live in `voices/{name}/`. The active voice is set in `config.md` (default: `amg`). The full voice guide is in `voices/{voice}/voice.md`. Organizational values live in `app/shared/values.md` — one set of values shared across all voices.
 
 ---
 
@@ -75,11 +77,14 @@ Config directives are governed by `app/config-spec.md`, which defines what's con
 | `/friction-log` | Log observations to the friction log from any context | When you notice something worth recording |
 | `/maintain` | Edit the NLA system itself (docs, skills, lib/) | When the user wants to improve or modify the system |
 | `/validate` | Check system consistency, trace scenarios, debug behavior | When you want to verify the system works as documented |
-| `/plan` | Planning mode for new tasks or major changes | When the user wants to plan before building |
+| `/think` | Collaborative design exploration | When work involves design judgment or multiple valid approaches |
+| `/debrief` | Reflect on completed work | At task transitions, while context is fresh |
 | `/check-feedback` | Discover and triage feedback from intake channels | Periodically, or when checking what's arrived |
 | `/write-letter` | Draft and submit feedback to another project | At the end of maintenance sessions |
 | `/install` | Install a new NLA package | When adding a new extension or capability |
-| `/update` | Update installed packages to latest | When checking for or applying package updates |
+| `/update` | Update the NLA — pull remotes, apply package updates | When checking for or applying package updates |
+| `/check-updates` | Scan for available updates without making changes | When checking what's changed upstream |
+| `/export` | Export NLA as a plugin for Claude Code or Cowork | When ready to distribute as a plugin |
 
 ### If the user asks about the system:
 -> Explain based on `app/overview.md`

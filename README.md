@@ -32,6 +32,7 @@ copydesk/
 │   ├── import.md                 # Batch import task skeleton
 │   ├── learn.md                  # Learn from human corrections
 │   └── shared/
+│       ├── values.md             # Organizational values and commitments
 │       └── common-patterns.md    # Universal patterns (TK notes, review checklist)
 ├── voices/                       # Voice packages (editorial identity)
 │   ├── CONTRACT.md               # What a voice package contains and why
@@ -66,7 +67,7 @@ Run `/preferences` for other options — formatting preferences, TK note verbosi
 Run `/onboard` to create a new voice package through guided conversation. The skill reads `voices/CONTRACT.md` to understand what a complete voice package needs, interviews you about your organization, and produces the files.
 
 A voice package includes:
-- **voice-and-values.md** (required) — Mission, audience, tone, editorial standards
+- **voice.md** (required) — Tone, personality, story architecture, style
 - **patterns.md** (required) — Punctuation, emphasis, section types, link conventions
 - **format-guide.md** (recommended) — How to analyze and format your content
 - **rationale.md**, **friction-log.md**, **import-criteria.md** (optional) — grow over time

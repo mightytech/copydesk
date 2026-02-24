@@ -1,27 +1,30 @@
 # Voice Package Contract
 
-A voice package defines an organization's complete editorial identity — tone, values, structural conventions, and formatting patterns. This contract specifies what a complete voice package contains and why each piece matters.
+A voice package defines an organization's editorial voice — tone, structural conventions, and formatting patterns. This contract specifies what a complete voice package contains and why each piece matters.
 
-The `/onboard` skill uses this contract to drive voice creation. It reads what exists, identifies gaps, and asks about them — explaining why each piece is important. This makes the contract not just a checklist but the engine of the onboarding conversation.
+Values (mission, commitments, ethical standards) live separately in `app/shared/values.md` — they're NLA-level, shared across all voices. A single Copydesk instance has one set of values but may have multiple voices (e.g., long-form articles vs. social posts).
+
+The `/onboard` skill uses this contract to drive voice creation. It reads what exists, identifies gaps, and asks about them — explaining why each piece is important. If `app/shared/values.md` doesn't exist yet, `/onboard` also creates it. This makes the contract not just a checklist but the engine of the onboarding conversation.
 
 ---
 
 ## Required Files
 
-### `voice-and-values.md`
+### `voice.md`
 
-**What:** The organization's editorial identity — mission, audience, tone, values, and standards.
+**What:** The organization's editorial voice — tone, personality, style, and how content is structured.
 
-**Why it matters:** This is the foundation every editorial decision builds on. Without it, the LLM has no basis for tone, emphasis, or structural choices. It's the difference between "format this content" and "format this content *as us*."
+**Why it matters:** This is how the organization sounds. Without it, the LLM has no basis for tone, emphasis, or structural choices. It's the difference between "format this content" and "format this content *as us*."
 
 **Should answer:**
-- Who is this organization? What do they do?
-- Who is the audience? What do they need?
 - What does the voice sound like? (Qualities like warm/formal, direct/nuanced, etc.)
-- What are the editorial values? (What do we refuse to do? What do we always do?)
 - What's the tone test? (How does someone check if content "sounds right"?)
+- How is content structured? (Story architecture, article flow)
+- What stylistic patterns define this voice? (Both/and thinking, narrative approaches)
 
-**Example sections:** Origin, Mission, Audience, Voice Qualities, Ethical Commitments, Glossary of Terms.
+**Example sections:** Core Qualities, What This Sounds Like, Tone Test, Story Architecture, For AI Agents.
+
+**Note:** Values (mission, audience, ethical commitments) live in `app/shared/values.md`, not here. Voice says *how we sound*; values say *what we stand for*.
 
 ### `patterns.md`
 
@@ -91,15 +94,16 @@ The `/onboard` skill uses this contract to drive voice creation. It reads what e
 
 ## Voice Package Scope
 
-A voice package is more than tone. It includes:
+A voice package includes:
 
 - **Voice** — How you sound (tone, register, vocabulary)
-- **Values** — What you stand for (mission, ethics, commitments)
 - **Structure** — How you organize content (section types, article architecture)
 - **Conventions** — Your house style (punctuation, emphasis, formatting rules)
 - **History** — Why you made specific choices (rationale, friction log)
 
-The directory is called `voices/` because that's intuitive, but a voice package is really a complete editorial identity.
+The directory is called `voices/` because that's intuitive, but a voice package is really a complete editorial style guide.
+
+**What does NOT belong in a voice package:** Values and commitments — those are NLA-level and live in `app/shared/values.md`. Different voices may target different contexts (long-form vs. social), but they share the same organizational values.
 
 **What does NOT belong in a voice package:** Output rendering — how content is encoded as HTML, JSON, or any specific format. That's the platform package's job (`platforms/{platform}/output-spec.md`). The voice says *what* to produce (sections, labels, structure). The platform says *how* to render it (HTML cards, JSON nodes, API calls).
 
@@ -107,7 +111,7 @@ The directory is called `voices/` because that's intuitive, but a voice package 
 
 ## Completeness
 
-A voice package doesn't need every file to be useful. The `/onboard` skill generates what it can from conversation and marks gaps with TK notes. A minimal package (just `voice-and-values.md` with basic tone guidance) is enough to start formatting — output will improve as the package grows.
+A voice package doesn't need every file to be useful. The `/onboard` skill generates what it can from conversation and marks gaps with TK notes. A minimal package (just `voice.md` with basic tone guidance) is enough to start formatting — output will improve as the package grows.
 
 The contract defines *completeness*, not *minimum viability*. Use `/onboard` again anytime to identify and fill gaps.
 

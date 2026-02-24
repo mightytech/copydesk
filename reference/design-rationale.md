@@ -73,7 +73,7 @@ app/
   learn.md                   ← Generic: how do I learn from corrections?
 voices/
   {voice}/
-    voice-and-values.md      ← Foundation: who is this organization?
+    voice.md                 ← How does this organization sound?
     patterns.md              ← Mechanics: what voice-specific patterns apply?
     format-guide.md          ← Specific: how does this voice format content?
     rationale.md             ← Why voice-specific decisions were made
