@@ -48,6 +48,8 @@ Raw content → /format → Publication-ready output → Human review
 | `/maintain` | Edit the system itself | When improving docs, skills, or lib code |
 | `/validate` | Check system consistency | When verifying the system works as documented |
 | `/plan` | Planning mode for changes | When planning before building |
+| `/check-feedback` | Discover and triage feedback from intake channels | Periodically, or when checking what's arrived |
+| `/write-letter` | Draft and submit feedback to another project | At the end of maintenance sessions |
 | `/install` | Install a new NLA package | When adding extensions |
 | `/update` | Update installed packages | When checking for updates |
 

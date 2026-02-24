@@ -19,6 +19,7 @@
 | `/format` | Active | Domain skill — format content |
 | `/import` | Active | Domain skill — batch import |
 | `/learn` | Active | Domain skill — learning feedback |
+| `/onboard` | Active | Domain skill — voice onboarding |
 | `/startup` | Active | Framework wrapper |
 | `/maintain` | Active | Framework wrapper |
 | `/friction-log` | Active | Framework wrapper |
@@ -27,6 +28,8 @@
 | `/validate` | Active | Framework wrapper |
 | `/install` | Active | Framework wrapper |
 | `/update` | Active | Framework wrapper |
+| `/check-feedback` | Active | Penny post extension |
+| `/write-letter` | Active | Penny post extension |
 
 ## Recent Changes
 

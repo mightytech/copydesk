@@ -76,6 +76,8 @@ Config directives are governed by `app/config-spec.md`, which defines what's con
 | `/maintain` | Edit the NLA system itself (docs, skills, lib/) | When the user wants to improve or modify the system |
 | `/validate` | Check system consistency, trace scenarios, debug behavior | When you want to verify the system works as documented |
 | `/plan` | Planning mode for new tasks or major changes | When the user wants to plan before building |
+| `/check-feedback` | Discover and triage feedback from intake channels | Periodically, or when checking what's arrived |
+| `/write-letter` | Draft and submit feedback to another project | At the end of maintenance sessions |
 | `/install` | Install a new NLA package | When adding a new extension or capability |
 | `/update` | Update installed packages to latest | When checking for or applying package updates |
 
@@ -175,6 +177,7 @@ Traditional code in `lib/` handles platform mechanics — JSON building, API cal
 | `config.md` | User preferences including active voice and platform (gitignored) |
 | `reference/` | Design rationale, friction log, session archives |
 | `../nla-framework/core/` | Framework foundations and skill logic |
+| `../nla-penny-post/` | Feedback conventions and skills (penny post extension) |
 | `lib/` | Traditional code helpers (platform builder, API scripts) |
 
 ---
